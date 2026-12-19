@@ -25,3 +25,10 @@
 ## 许可
 
 MIT License，欢迎使用和改进，注明出处即可。
+
+## 社群入口
+
+想一起交流 AI 做软件、做视频、搞自动化的，来讨论区留言，我拉你进社群。
+
+讨论区：https://github.com/haichaoer/auto-seller/discussions
+
