@@ -20,7 +20,7 @@
 
 - 对话截图为测试对话演示
 - 工作流文档：[全自动版](workflow-full-auto.md) · [省流版](workflow-manual.md)
-- 我是钧天，11月才接触AI，一个多月花100块做出了这些东西。想建个AI社群，一起交流进步
+- 我是钧天，2026年11月接触AI，做出了这些东西。想建个AI社群，一起交流进步
 
 ## 许可
 
@@ -31,4 +31,3 @@ MIT License，欢迎使用和改进，注明出处即可。
 想一起交流 AI 做软件、做视频、搞自动化的，来讨论区留言，我拉你进社群。
 
 讨论区：https://github.com/haichaoer/auto-seller/discussions
-
